@@ -58,7 +58,7 @@ namespace WebAppPoliMusicV2
                 {
                     Session[Util.Constants.USER] = user;
                     FormsAuthentication.RedirectFromLoginPage(login, true);
-                    Response.Redirect("~/DesktopAdmin.aspx?uid=" + user.ID, true);
+                    Response.Redirect("~/Song.aspx", true);
                 }
                 else
                 {
