@@ -1,0 +1,21 @@
+# Visual Studio / Rider / Resharper
+.vs/
+*.vsidx
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Build outputs (bin y obj nunca se suben)
+[Bb]in/
+[Oo]bj/
+
+# Archivos comprimidos o temporales
+*.rar
+*.zip
+*.7z
+*.tar.gz
+*.bak
+*.tmp
+*.log
+/packages
